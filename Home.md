@@ -1,3 +1,5 @@
-# Welcome to the StockPrediction_AidanGrimmett_COS30018 wiki! 
+# Welcome to Aidan's Stock Prediction wiki! 
 
-* [B.1_Report_Aidan.pdf](https://github.com/user-attachments/files/16637471/B.1_Report_Aidan.pdf)
+Here are all of the weekly reports so far!
+
+* [B.1_Report_Aidan.pdf](https://github.com/user-attachments/files/16637765/B.1_Report_Aidan.pdf)
